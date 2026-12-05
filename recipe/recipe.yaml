@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: a2wsgi
-  version: "1.10.10"
+  version: "1.10.11"
 
 package:
   name: ${{ name|lower }}
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/a2wsgi-${{ version }}.tar.gz
-  sha256: a5bcffb52081ba39df0d5e9a884fc6f819d92e3a42389343ba77cbf809fe1f45
+  sha256: a0e9a63d8120138cdaf63548a6cb4ea477d82bd8037a37ebf7f69448f5946653
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
